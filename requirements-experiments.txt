@@ -1,0 +1,14 @@
+# Dependencies used by the curated experiment runners.
+# Install only if reproducing the experiments (report generation has its own requirements).
+numpy
+pandas
+pyarrow
+scikit-learn
+tqdm
+faiss-cpu
+transformers
+torch
+openai
+datasets
+
+python-dotenv

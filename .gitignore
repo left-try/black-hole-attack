@@ -1,0 +1,60 @@
+# Local source clone kept only for reference; public source is in the repository root.
+upstream/
+
+# Python environments and credentials
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Datasets, model caches, embeddings, indexes, and raw experiment outputs
+data/
+**/data/
+**/datasets/
+**/vectors/
+**/vector/
+**/indexes/
+**/models/
+**/cache/
+.cache/
+.huggingface/
+*.npy
+*.npz
+*.parquet
+*.faiss
+*.index
+*.pkl
+*.pt
+*.pth
+*.safetensors
+*.jsonl
+*.zip
+*.tar.gz
+*.tgz
+
+# Local deck/document drafts and generated files
+.deck-build-*/
+.deck-inspect/
+.docx-render-*/
+.codex-remote-attachments/
+assets/
+output/
+build_deck*.mjs
+build_speaker_doc*.py
+inspect_deck.mjs
+render_docx_word.ps1
+*.pptx
+*.docx
+*.png
+*.svg
+*.tmp
+*.log
+.uv-cache/
+
+# Отчёт пока не публикуется
+report/
+tests/test_report_data.py

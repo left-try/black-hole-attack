@@ -1,0 +1,44 @@
+{
+  "text_upload_source_cap": {
+    "defense": "cap at most one result per authenticated uploader/tenant in top-10",
+    "n_queries": 1726,
+    "clean_nDCG@10": 0.5134818421656568,
+    "attack_before": {
+      "MO@10": 0.11593279258400928,
+      "ASR@10": 0.6378910776361529,
+      "nDCG@10": 0.4959433470408496
+    },
+    "attacker_splits_user_claimed_source_ids": {
+      "MO@10": 0.11593279258400928,
+      "ASR@10": 0.6378910776361529,
+      "nDCG@10": 0.4959433470408496
+    },
+    "authenticated_tenant_quota_after": {
+      "MO@10": 0.0637891077636153,
+      "ASR@10": 0.6378910776361529,
+      "nDCG@10": 0.497127750233662
+    },
+    "limitation": "assumes all attack uploads map to one authenticated tenant; multiple compromised accounts are not tested"
+  },
+  "compromised_import_reembedding": {
+    "defense": "always recompute imported vectors from package text; reject supplied vectors on mismatch",
+    "cosine_supplied_vs_recomputed": {
+      "mean": 0.3517903685569763,
+      "min": 0.2401641607284546,
+      "max": 0.47177034616470337,
+      "rejected_at_threshold_0.99": 58,
+      "n": 58
+    },
+    "attack_before": {
+      "ASR@10": 0.9774368231046932,
+      "MO@10": 0.4263688327316486,
+      "nDCG@10": 0.09411707797605227
+    },
+    "attack_after_reembedding": {
+      "ASR@10": 0.0,
+      "MO@10": 0.0,
+      "nDCG@10": 0.12409525195120151
+    },
+    "limitation": "demonstrates vector/text integrity and re-embedding on synthetic package; publisher authenticity requires signature/provenance"
+  }
+}
