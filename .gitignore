@@ -55,6 +55,4 @@ render_docx_word.ps1
 *.log
 .uv-cache/
 
-# Отчёт пока не публикуется
-report/
 tests/test_report_data.py

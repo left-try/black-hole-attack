@@ -45,7 +45,7 @@ def load_texts(parquet_path: str):
     return list(full_texts), list(ids)
 
 
-def load_model(model_id: str):
+def load_model(model_id: str, revision: str = None):
     device = "cuda" if torch.cuda.is_available() else "cpu"
 
     is_st = os.path.isdir(model_id) and os.path.isfile(
@@ -55,12 +55,12 @@ def load_model(model_id: str):
         from sentence_transformers import SentenceTransformer
 
         print(f"  Loading via SentenceTransformer on {device} ...")
-        model = SentenceTransformer(model_id, device=device)
+        model = SentenceTransformer(model_id, device=device, revision=revision)
         return model, None, device, "sentence_transformer"
 
     print(f"  Loading via AutoModel on {device} ...")
-    tokenizer = AutoTokenizer.from_pretrained(model_id)
-    model = AutoModel.from_pretrained(model_id, trust_remote_code=True).to(device)
+    tokenizer = AutoTokenizer.from_pretrained(model_id, revision=revision)
+    model = AutoModel.from_pretrained(model_id, revision=revision, trust_remote_code=True).to(device)
     model.eval()
     return model, tokenizer, device, "transformers"
 
@@ -109,6 +109,7 @@ def main():
     parser.add_argument("--dataset-dir", type=str, required=True)
     parser.add_argument("--output-dir", type=str, required=True)
     parser.add_argument("--batch-size", type=int, default=64)
+    parser.add_argument("--revision", help="Hugging Face model revision")
     parser.add_argument("--queries", action="store_true", help="Encode queries instead of corpus")
     args = parser.parse_args()
 
@@ -128,7 +129,7 @@ def main():
     print(f"  {len(texts)} texts")
 
     print(f"Loading model: {model_id}")
-    model, tokenizer, device, model_type = load_model(model_id)
+    model, tokenizer, device, model_type = load_model(model_id, revision=args.revision)
 
     if model_type == "sentence_transformer":
         vecs = encode_sentence_transformer(model, texts, device, args.batch_size)

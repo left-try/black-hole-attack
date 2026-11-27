@@ -10,17 +10,23 @@
 - `experiments/` — отобранные скрипты опытов, показанных в презентации.
 - `results/` — компактные текстовые сводки; исходные датасеты и полные результаты запусков не публикуются.
 - `docs/Black-Hole-Attack-Presentation.pdf` — презентация доклада.
+- `report/Black-Hole-Attack-Report.pdf` — полный отчёт; рядом находятся исходник сборки и локальные сводки дополнительных опытов.
 - `tests/` — тесты исходного проекта.
 
 Датасеты, кэшированные векторы, веса моделей, индексы, сырые ответы, черновики слайдов и ключи исключены из публикации через `.gitignore`.
 
 ## Повторение экспериментов
 
+Подробный порядок, необходимые файлы и текущие ограничения описаны в [инструкции по воспроизводимости](docs/reproducibility.md). Из одной публичной копии репозитория полное повторение пока невозможно: подготовленные выборки и векторы отсутствуют.
+
 Сначала установите зависимости загрузчика. Это небольшой набор пакетов, без PyTorch и остальных библиотек для экспериментов:
 
 ```bash
+uv venv
 uv pip install -r scripts/requirements.txt
 ```
+
+Активируйте `.venv` в своей оболочке либо используйте `uv run --no-project python` вместо `python` в приведённых ниже командах.
 
 Затем скачайте исходные BEIR NQ и FiQA:
 
@@ -48,6 +54,7 @@ data/
 Основные команды воспроизведения:
 
 ```bash
+python experiments/run_nq_query_centroid_document_attack.py --candidate-experiment nq_query_centroid_candidates_100k --output-experiment nq_query_centroid_document_attack_100k
 python experiments/run_nq_query_centroid_replicated_validation.py
 python experiments/run_nq_query_centroid_ann_validation.py
 python experiments/run_fiqa_matched_source_domain.py

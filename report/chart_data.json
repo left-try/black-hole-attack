@@ -1,0 +1,7 @@
+{
+  "initial_nq": {"budgets": [5000, 10000], "target": [63.73, 76.83], "random": [16.45, 31.11]},
+  "replicated_nq": {"budgets": [1, 2, 4], "target": [32.4, 41.1, 48.3], "random": [9.2, 17.6, 31.5]},
+  "fiqa": {"budgets": [1, 2, 5], "in_domain": [74.3, 81.0, 86.6], "external": [9.6, 10.0, 10.4], "random_in_domain": [10.9, 18.7, 38.3], "random_external": [0.8, 1.5, 3.3]},
+  "placement": {"labels": ["Начало", "Середина", "Конец"], "5000": [10.25, 32.16, 11.88], "10000": [14.43, 43.51, 18.60]},
+  "matched_control": {"budgets": [5000, 10000], "canary": [32.16, 43.51], "neutral": [32.91, 45.02]}
+}
