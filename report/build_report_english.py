@@ -453,7 +453,7 @@ class ResearchDocument(SimpleDocTemplate):
             w, height = A4
             canvas.setFillColor(GREY)
             canvas.setFont('Body', 10)
-            canvas.drawCentredString(w / 2, height - 32 * mm, 'RESEARCH REPORT - MACHINE TRANSLATION DRAFT')
+            canvas.drawCentredString(w / 2, height - 32 * mm, 'RESEARCH REPORT')
             canvas.setFillColor(NAVY)
             canvas.setFont('Bold', 23)
             canvas.drawCentredString(w / 2, height - 57 * mm, 'BLACK-HOLE ATTACK')
@@ -487,7 +487,7 @@ class ResearchDocument(SimpleDocTemplate):
                     canvas.linkURL(url, (21 * mm + offset, y - 2, 21 * mm + offset + pdfmetrics.stringWidth(url, 'Body', 7.4), y + 8), relative=0)
                     canvas.setFillColor(GREY)
         canvas.restoreState()
-out = HERE / 'Black-Hole-Attack-Report-English-DRAFT.pdf'
+out = HERE / 'Black-Hole-Attack-Report-English.pdf'
 doc = ResearchDocument(str(out), pagesize=A4, leftMargin=21 * mm, rightMargin=21 * mm, topMargin=18 * mm, bottomMargin=38 * mm, title='Black-Hole Attack: Research Overview', author='Ivan Stakhov')
 doc.build(story)
 print(out)
