@@ -576,11 +576,11 @@ class ResearchDocument(SimpleDocTemplate):
             canvas.setFont("Body", 10)
             canvas.drawCentredString(w/2, height-32*mm, "ИССЛЕДОВАТЕЛЬСКАЯ РАБОТА")
             canvas.setFillColor(NAVY)
-            canvas.setFont("Bold", 23)
-            canvas.drawCentredString(w/2, height-57*mm, "BLACK-HOLE ATTACK")
+            canvas.setFont("Bold", 19)
+            canvas.drawCentredString(w/2, height-57*mm, "ОТРАВЛЕНИЕ ВЕКТОРНОГО ПОИСКА")
             canvas.setFont("Body", 13)
-            canvas.drawCentredString(w/2, height-69*mm, "Атаки на векторный поиск")
-            canvas.drawCentredString(w/2, height-76*mm, "и системы дополнения ответа данными")
+            canvas.drawCentredString(w/2, height-69*mm, "Атаки через текстовые документы")
+            canvas.drawCentredString(w/2, height-76*mm, "и методы защиты")
             canvas.setFont("Body", 11)
             canvas.drawString(115*mm, 91*mm, "Автор: Иван Стахов")
             canvas.drawString(115*mm, 84*mm, "Product Engineer, Froxy Labs")
@@ -612,6 +612,6 @@ class ResearchDocument(SimpleDocTemplate):
 out = HERE / "Black-Hole-Attack-Report.pdf"
 doc = ResearchDocument(str(out), pagesize=A4, leftMargin=21*mm, rightMargin=21*mm,
                        topMargin=18*mm, bottomMargin=38*mm,
-                       title="Black-Hole Attack: исследовательский обзор", author="Иван Стахов")
+                       title="Отравление векторного поиска: атаки через текстовые документы и методы защиты", author="Иван Стахов")
 doc.build(story)
 print(out)

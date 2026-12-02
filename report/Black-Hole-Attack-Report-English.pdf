@@ -1152,8 +1152,8 @@ endobj
 endobj
 108 0 obj
 <<
-/Author (Ivan Stakhov) /CreationDate (D:20261202173509+06'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261202173509+06'00') /Producer (ReportLab PDF Library - www.reportlab.com) 
-  /Subject (\(unspecified\)) /Title (Black-Hole Attack: Research Overview) /Trapped /False
+/Author (Ivan Stakhov) /CreationDate (D:20261202181842+06'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261202181842+06'00') /Producer (ReportLab PDF Library - www.reportlab.com) 
+  /Subject (\(unspecified\)) /Title (Retrieval Poisoning in Vector Search: Text-Based Attacks and Defenses) /Trapped /False
 >>
 endobj
 109 0 obj
@@ -1166,10 +1166,10 @@ endobj
 endobj
 110 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 464
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 445
 >>
 stream
-GasJNgM5J.&;KZH'`V`?R;-?[]i0ML8e"@^I0!>Km52589!W0f^2#"q'e7);Z7n)lpG4?F:PYj[h?2pQT._'5Ld/\D1u\jRb^O4&dV0..EQ5k@Tj4ioF4kDF+;J_\4@j8,as"/1*RJ`2"FZgVmDu<_^_nKmb_Z.,P`Mf2:JNnfhlY)6Z<1I=@9q_pYN'uJT84Ra8LP+<3GI,JD\Yg7FoQd?-+qV@f&q,^3GDI@LcT5q`L''VX5`-ng"#bq6kNpTcW'Mk'$.<cYhG7n+LBi:ONe0;(rrY*5hG#Je77*?BWAf'/RWWCbIPEG-#K_f`)c70Rqf#Y*$-2O2>a6kn(TFKVdXE8_uJsn$jEgL`&J)nr/Ao7?.&8TMo3'jqChViXBOD=e\eOO^;X'Cp_8.5H.-u,6Tq/[\+aagoUg*UGCQ3gWkL.I'lV3uG0gQ_IIIW:,Ak]N#e(\W^YVtd+T~>endstream
+GasJMbAQ&g&4Q?iMS!]RB$(uT7!@ah8h7]]*LXuT[?X77aJc0Cl/.hj'0lS-"9c6nbW0m%%$_<`pZ;K9MthJ3?pVF0)`!4j'J]KSnOo^bA0n\p\JJ/4D<f:s;ZZ.@<:3&lB\#1AR5G$$9pVHUh-tDF>$9pPM*3ZS6ScfNoVb6W%)u(CYqBY=q(G^dC0AO%Ljot3L*WRH@87`Lc8uJuKC5ih-kaKk_g+[<aAJ];9c,]2jBk<[.Z:@\*33Y]?7sC>:Qu5l($BR>i=KI-T-uZ%d`sj4j%)LuaXDHT`KD/\Z$Gb5cg#qb`N8Ooc2A]+]>]in\nUo`rdDEp9>MPVYrMt<IY-_pYN`9lfjfNDlb9-AW`uS%qYk[4oFY#K@TIN6\a"@ma%_Vh]t%pJVYc7/DYO&>oD83D]]'r72E=GtHQW0JT+rYi6Fb7$r<F:uP@O~>endstream
 endobj
 111 0 obj
 <<
@@ -1492,42 +1492,42 @@ xref
 0000169965 00000 n 
 0000171141 00000 n 
 0000171213 00000 n 
-0000171520 00000 n 
-0000171800 00000 n 
-0000172356 00000 n 
-0000174071 00000 n 
-0000176311 00000 n 
-0000180583 00000 n 
-0000182480 00000 n 
-0000184693 00000 n 
-0000186530 00000 n 
-0000188572 00000 n 
-0000190729 00000 n 
-0000193528 00000 n 
-0000196230 00000 n 
-0000199433 00000 n 
-0000201412 00000 n 
-0000203212 00000 n 
-0000205226 00000 n 
-0000207498 00000 n 
-0000209191 00000 n 
-0000211463 00000 n 
-0000213836 00000 n 
-0000216375 00000 n 
-0000218770 00000 n 
-0000221085 00000 n 
-0000223094 00000 n 
-0000224799 00000 n 
-0000227028 00000 n 
-0000228810 00000 n 
-0000230907 00000 n 
-0000232531 00000 n 
-0000234303 00000 n 
-0000236101 00000 n 
+0000171553 00000 n 
+0000171833 00000 n 
+0000172370 00000 n 
+0000174085 00000 n 
+0000176325 00000 n 
+0000180597 00000 n 
+0000182494 00000 n 
+0000184707 00000 n 
+0000186544 00000 n 
+0000188586 00000 n 
+0000190743 00000 n 
+0000193542 00000 n 
+0000196244 00000 n 
+0000199447 00000 n 
+0000201426 00000 n 
+0000203226 00000 n 
+0000205240 00000 n 
+0000207512 00000 n 
+0000209205 00000 n 
+0000211477 00000 n 
+0000213850 00000 n 
+0000216389 00000 n 
+0000218784 00000 n 
+0000221099 00000 n 
+0000223108 00000 n 
+0000224813 00000 n 
+0000227042 00000 n 
+0000228824 00000 n 
+0000230921 00000 n 
+0000232545 00000 n 
+0000234317 00000 n 
+0000236115 00000 n 
 trailer
 <<
 /ID 
-[<5dc2cd601523d56cc6b452128759066c><5dc2cd601523d56cc6b452128759066c>]
+[<a126204003d74ea868397b419e7bd11c><a126204003d74ea868397b419e7bd11c>]
 % ReportLab generated PDF document -- digest (http://www.reportlab.com)
 
 /Info 108 0 R
@@ -1535,5 +1535,5 @@ trailer
 /Size 141
 >>
 startxref
-237621
+237635
 %%EOF

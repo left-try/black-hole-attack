@@ -212,7 +212,6 @@
   "Полный экспорт": "Full export",
   "Вспомогательные данные": "Supporting data",
   "75 ответов": "75 replies",
-  "Black-Hole Attack: исследовательский обзор": "Black-Hole Attack: Research Overview",
   "Иван Стахов": "Ivan Stakhov",
   "Документы": "Documents",
   "тексты базы": "texts of the database",
@@ -313,7 +312,6 @@
   "Схема 3. Подбор и оценка в исходном опыте NQ. Обе группы текстов выбирались из одного пула кандидатов.": "Figure 3. Selection and evaluation from NQ baseline experience. Both groups of texts were selected from the same pool of candidates.",
   "Схема 4. Предлагаемая проверка соответствия текста и вектора при импорте готового набора.": "Figure 4. Proposed verification of text and vector conformity at the time of import of the complete set.",
   "ИССЛЕДОВАТЕЛЬСКАЯ РАБОТА": "RESEARCH WORK",
-  "Атаки на векторный поиск": "Attack on vector search",
-  "и системы дополнения ответа данными": "and data supplementing systems",
-  "Автор: Иван Стахов": "Author: Ivan Stakhov"
+  "Автор: Иван Стахов": "Author: Ivan Stakhov",
+  "Отравление векторного поиска: атаки через текстовые документы и методы защиты": "Retrieval Poisoning in Vector Search: Text-Based Attacks and Defenses"
 }
